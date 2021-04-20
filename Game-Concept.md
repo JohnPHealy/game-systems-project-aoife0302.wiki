@@ -1,1 +1,1 @@
-Welcome to the game-systems-project-aoife0302 wiki!
+This game will be a Zelda-like game made in the format of 2D top down. This game is made with open source pixel art as art is my strong suit, I want to focus more on the coding side of this project. The player experience will be having the freedom of an open world game, making their own choices of where to go and what to do. (Add sketches)
