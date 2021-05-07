@@ -4,6 +4,8 @@ This game will be a Zelda-like game made in the format of 2D top down. This game
 
 References: 
 
+https://assetstore.unity.com/packages/audio/music/orchestral/ultimate-game-music-collection-37351 (audio source)
+
 https://opengameart.org/content/zelda-like-tilesets-and-sprites (art work)
 
 https://vryell.itch.io/tiny-castle-pack (Boss Artwork)
