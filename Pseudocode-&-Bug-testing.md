@@ -1,1 +1,1 @@
-To bug test this game
+To bug test this game I got family and friends to play this game multiple times (also myself) and watched what they did in the game. I found problems such as them finishing the game without even touching the dungeon
